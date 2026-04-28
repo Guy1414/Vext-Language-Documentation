@@ -2,6 +2,13 @@
 
 Welcome to the **Vext Language Specification**. Vext is a statically-analyzed, dynamically-typed scripting language designed for fast execution, seamless tool integration (like VS Code), and high developer ergonomics.
 
+---
+
+## Activity
+![Alt](https://repobeats.axiom.co/api/embed/9745b2ecd17b8ca3ef8d5fbbebf6beb6f7c979ca.svg "Repobeats analytics image")
+
+---
+
 ## Philosophy
 Vext is built on a C-style syntax but aims to eliminate boilerplate through type inference (`auto`) and automatic coercion for safe primitives while remaining strictly typed under the hood. It compiles entirely Ahead-Of-Time (AOT) to a custom virtualization bytecode, guaranteeing syntax correctness before execution begins.
 
