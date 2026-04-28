@@ -53,16 +53,16 @@ auto userAlias = "Player"; // Infers `string`
 Every intrinsic variable in Vext has access to built-in structural properties. Because the VM manages variables directly in high-performance memory slots, you can pull distinct runtime metrics immediately using the Member Access operator (`.`).
 
 Currently, Vext supports:
-- **`.type`** : Yields a string representing the structural type ("int", "float", "bool", "string").
+- **`.Type`** : Yields a string representing the structural type ("int", "float", "bool", "string").
 - **`.ToString()`** : Explicitly casts a variable to a string literal.
-- **`.length`** : Yields the length of the string representation of any variable.
+- **`.Length`** : Yields the length of a string variable. (Strings only)
 
 *Example:*
 ```vext
-auto f = 3.14;
-IO.println(f.type);       // prints "float"
-IO.println(f.ToString()); // prints "3.14"
-IO.println(f.length);     // prints 4
+auto s = "Vext";
+IO.Println(s.Type);       // prints "string"
+IO.Println(s.ToString()); // prints "Vext"
+IO.Println(s.Length);     // prints 4
 ```
 
 ---

@@ -102,7 +102,7 @@ The Lexer merges the following combinations into single structural operators rat
 ### Punctuation Characters
 - `;` Statement terminator (Mandatory)
 - `,` Argument separator
-- `.` Member access (`IO.println`)
+- `.` Member access (`IO.Println`)
 - `( )` Function definitions, calls, and expression precedence bounds
 - `{ }` Block scopes
 - `|` Unused bitwise hook (Reserved)

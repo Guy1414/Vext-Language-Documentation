@@ -33,7 +33,7 @@ A Vext program is a flat sequence of statements.
 <block_statement> ::= "{" <statement>* "}"
 
 <variable_declaration> ::= <type> <identifier> ("=" <expression>)? ";"
-<type> ::= "int" | "float" | "bool" | "string" | "auto"
+<type> ::= "int" | "float" | "bool" | "string" | "auto" | "is" | "as"
 
 <function_declaration> ::= (<type> | "void") <identifier> "(" <parameters>? ")" <block_statement>
 <parameters> ::= <parameter> ("," <parameter>)*
@@ -56,7 +56,7 @@ Expressions follow strict precedence climbing.
 ```text
 <expression> ::= <assignment>
 
-<assignment> ::= <logical_or> ( ( "=" | "+=" | "-=" | "*=" | "/=" ) <assignment> )?
+<assignment> ::= <logical_or> ( ( "=" | "+=" | "-=" | "*=" ) <assignment> )?
 
 <logical_or> ::= <logical_and> ( "||" <logical_and> )*
 <logical_and> ::= <equality> ( "&&" <equality> )*

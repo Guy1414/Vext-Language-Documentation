@@ -1,50 +1,76 @@
 # The IO Module
 
-The `IO` module represents Vext's system input/output interface limits elegantly. It operates securely avoiding arbitrary execution hooks by mapping completely explicitly cleanly seamlessly.
+The `IO` module provides the standard input and output interface for Vext. It allows your programs to communicate with the user via the terminal or integrated editor components.
 
 ---
 
-## 1. Importing
+## 1. Usage
 
-The Vext language resolves module dependencies implicitly! You do *not* need to include an `import` statement at the top of your Vext file.
-
-The compiler detects any invocation prefixed with `IO.` and strictly natively includes the C# `IOModule` hooks cleanly natively linearly natively!
+Vext resolves module dependencies implicitly. You do not need to import the `IO` module. The compiler automatically includes the necessary hooks when it detects an `IO.` prefix.
 
 ---
 
 ## 2. Standard Output
 
-### `IO.println`
-Outputs standard strings directly into the terminal or IDE output boundaries exactly securely softly perfectly. It natively evaluates implicit string coercion natively linearly perfectly linearly.
+The output functions handle implicit string conversion for all primitive types.
 
-**Signature:**
+### `IO.Print`
+Outputs a value to the standard output stream without a trailing newline.
+
+**Signatures:**
 ```vext
-void IO.println(auto input)
+void IO.Print(auto value)
+void IO.Print() // Prints an empty string
+```
+
+### `IO.Println`
+Outputs a value followed by a newline.
+
+**Signatures:**
+```vext
+void IO.Println(auto value)
+void IO.Println() // Prints a blank line
 ```
 
 **Examples:**
 ```vext
-IO.println("System Booted.");
-IO.println(42);                // Evaluates int mapping linearly
-IO.println("Total: " + 100);   // String formatting cleanly!
+IO.Print("Loading: ");
+IO.Println(75 + "%"); // "Loading: 75%"
 ```
 
 ---
 
 ## 3. Standard Input
 
-### `IO.readLine`
-Suspends Vext VM processing loops fully securely waiting for an incoming user text input natively flawlessly natively natively.
+Input functions suspend execution until the user provides a value.
 
-*If you are executing Vext inside the VS Code visual editor exactly natively cleanly, the extension generates a native UI Input Box mapped dynamically via custom JSON-RPC cleanly softly!*
+### `IO.ReadLine`
+Reads a line of text from the input stream.
 
 **Signature:**
 ```vext
-string IO.readLine(string prompt)
+string IO.ReadLine()
 ```
 
-**Examples:**
+### `IO.ReadInt`
+Reads an integer from the input stream.
+
+**Signature:**
 ```vext
-string name = IO.readLine("Please enter your target ID: ");
-IO.println("Welcome, " + name);
+int IO.ReadInt()
+```
+
+### `IO.ReadFloat`
+Reads a floating-point number from the input stream.
+
+**Signature:**
+```vext
+float IO.ReadFloat()
+```
+
+**Example:**
+```vext
+IO.Print("Enter your age: ");
+int age = IO.ReadInt();
+IO.Println("Next year you will be " + (age + 1));
 ```

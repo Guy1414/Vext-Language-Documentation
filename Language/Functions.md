@@ -31,7 +31,7 @@ When you define a parameter as `auto`, the engine bypasses strict primitive chec
 
 ```vext
 void debugPrint(auto value) {
-    IO.println("System Log: " + value.ToString());
+    IO.Println("System Log: " + value.ToString());
 }
 
 debugPrint(100);    // System Log: 100
@@ -65,8 +65,8 @@ string greet(string name) {
 
 // The Virtual Machine dynamically evaluates the argument length count 
 // natively matching the correct execution pointer safely!
-IO.println(greet());        // "Hello, User!"
-IO.println(greet("Vext"));  // "Hello, Vext!"
+IO.Println(greet());        // "Hello, User!"
+IO.Println(greet("Vext"));  // "Hello, Vext!"
 ```
 
 ### Default Parameters
