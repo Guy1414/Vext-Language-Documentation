@@ -89,3 +89,22 @@ string message = "Current HP: " + hp;
 // Vext executes 'hp.ToString()' natively on execution. 
 // Yields: "Current HP: 100"
 ```
+
+---
+
+## 5. Explicit Casting
+
+While Vext handles safe coercions automatically, you can force a type conversion using the cast operator. This is useful when you need to narrow a type (e.g., `float` to `int`).
+
+**Syntax:** `(type)expression`
+
+```vext
+float pi = 3.14;
+int truncatedPi = (int)pi; // truncatedPi is 3
+
+auto score = 95;
+float preciseScore = (float)score; // preciseScore is 95.0
+```
+
+> [!NOTE]  
+> Casting to `bool` follows the logic where `0` or `0.0` becomes `false`, and any other number becomes `true`. Empty strings become `false`, while non-empty strings become `true`.

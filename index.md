@@ -12,7 +12,7 @@ Vext is built around a few core philosophies:
 1. **Safety and Predictability:** Vext uses a stack-based Virtual Machine and handles its own robust value lifecycles, reducing the reliance on aggressive garbage collection pauses.
 2. **Familiar Syntactical Sugar:** If you know C, C++, or C#, you know Vext. Control flow (`if`, `while`, `for`), blocks `{ }`, and standard logic follow standard C-family traditions.
 3. **Automated Typings:** The `auto` keyword handles complex inferences, while you can easily drop down to raw primitives like `int` and `float` for strict mathematical domains.
-4. **Deep Math and IO Integration:** The Vext Standard Library provides direct, natively hyper-optimized access to core mathematical functions (`Math.sin()`, `Math.sqrt()`) and system interactions (`IO.println()`).
+4. **Deep Math and IO Integration:** The Vext Standard Library provides direct, natively hyper-optimized access to core mathematical functions (`Math.Sin()`, `Math.Sqrt()`) and system interactions (`IO.Println()`).
 
 ---
 

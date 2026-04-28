@@ -46,14 +46,14 @@ Identifiers name variables, modules, and functions. They must begin with a lette
 
 Keywords are reserved identifiers that have special meaning to the Vext compiler. They cannot be used as variable or function names:
 
-| Return Types | Types      | Control Flow | Matching  |
-|--------------|------------|--------------|-----------|
-| `void`       | `int`      | `if`         | `is`      |
-| `return`     | `float`    | `else`       | `as`      |
-|              | `bool`     | `while`      |           |
-|              | `string`   | `for`        |           |
-|              | `auto`     |              |           |
-|              | `numeral`  |              |           |
+| Return Types | Types      | Control Flow |
+|--------------|------------|--------------|
+| `void`       | `int`      | `if`         |
+| `return`     | `float`    | `else`       |
+|              | `bool`     | `while`      |
+|              | `string`   | `for`        |
+|              | `auto`     |              |
+|              | `numeral`  |              |
 
 ---
 
