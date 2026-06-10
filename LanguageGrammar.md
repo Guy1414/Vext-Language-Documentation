@@ -27,6 +27,7 @@ A Vext program is a flat sequence of statements.
               | <while_statement> 
               | <for_statement> 
               | <return_statement> 
+              | <assignment_statement>
               | <expression_statement> 
               | <block_statement>
 
@@ -48,6 +49,7 @@ A Vext program is a flat sequence of statements.
 <for_statement> ::= "for" "(" (<variable_declaration> | <expression_statement>) <expression> ";" <expression> ")" <block_statement>
 
 <return_statement> ::= "return" <expression>? ";"
+<assignment_statement> ::= <identifier> ( "=" | "+=" | "-=" | "*=" ) <expression> ";"
 <expression_statement> ::= <expression> ";"
 ```
 
@@ -68,7 +70,7 @@ Expressions follow strict precedence climbing.
 <multiplicative> ::= <exponent> ( ( "*" | "/" | "%" ) <exponent> )*
 <exponent> ::= <unary> ( "**" <exponent> )*
 
-<unary> ::= ( "!" | "-" | "+" ) <unary> | <postfix>
+<unary> ::= ( "!" | "-" ) <unary> | <postfix>
 <postfix> ::= <primary> ( "++" | "--" )?
 
 <primary> ::= <int_literal> | <float_literal> | <bool_literal> | <string_literal> 

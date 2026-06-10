@@ -39,6 +39,12 @@ Build robust, reusable components. Understand `auto` parameters, `numeral` types
 - **[IO Module](StdLib/IO.md):** Printing and formatting to output streams.
 - **[Math Module](StdLib/Math.md):** Advanced trigonometry and exponentiation mapping directly to the underlying CPU logic.
 
+### [7. Execution Model & Errors](ExecutionModel.md)
+Learn how the stack-based Virtual Machine reads your code and how compiler diagnostic errors are thrown.
+
+### [8. Formal Language Grammar (EBNF)](LanguageGrammar.md)
+The strict technical syntax rules defining valid Vext source files.
+
 ---
 
 *Ready to start? Dive into the **[Lexical Structure](Language/LexicalStructure.md)** to begin executing Vext.*

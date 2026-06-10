@@ -10,7 +10,7 @@ The `Math` module provides high-performance mathematical functions that map dire
 | :--- | :--- | :--- | :--- |
 | **`Math.Sqrt`** | `(numeral n)` | `float` | Square root of `n`. |
 | **`Math.Pow`** | `(numeral b, numeral p)` | `float` | `b` raised to the power of `p`. |
-| **`Math.Abs`** | `(numeral n)` | `float` | Absolute value of `n`. |
+| **`Math.Abs`** | `(int n)`<br>`(float n)` | `int`<br>`float` | Absolute value of `n`. |
 | **`Math.Log`** | `(numeral n)` | `float` | Natural logarithm (base *e*) of `n`. |
 | **`Math.Exp`** | `(numeral n)` | `float` | *e* raised to the power of `n`. |
 | **`Math.Sin`** | `(numeral a)` | `float` | Sine of angle `a` (in radians). |
@@ -19,10 +19,10 @@ The `Math` module provides high-performance mathematical functions that map dire
 | **`Math.Round`** | `(numeral n)` | `float` | Rounds `n` to the nearest whole number. |
 | **`Math.Floor`** | `(numeral n)` | `float` | Returns the largest integer <= `n`. |
 | **`Math.Ceil`** | `(numeral n)` | `float` | Returns the smallest integer >= `n`. |
-| **`Math.Min`** | `(numeral a, numeral b)` | `float` | Returns the smaller of two numbers. |
-| **`Math.Max`** | `(numeral a, numeral b)` | `float` | Returns the larger of two numbers. |
+| **`Math.Min`** | `(int a, int b)`<br>`(float a, float b)` | `int`<br>`float` | Returns the smaller of two numbers. |
+| **`Math.Max`** | `(int a, int b)`<br>`(float a, float b)` | `int`<br>`float` | Returns the larger of two numbers. |
 | **`Math.Random`** | `()` | `float` | Random value between `0.0` and `1.0`. |
-| **`Math.Random`** | `(int min, int max)` | `int` | Random integer between `min` and `max`. |
+| **`Math.Random`** | `(numeral min, numeral max)` | `float` | Random float between `min` and `max`. |
 
 ---
 

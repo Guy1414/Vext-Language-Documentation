@@ -16,10 +16,11 @@ Vext is built on a C-style syntax but aims to eliminate boilerplate through type
 
 Explore the core features of the language through the following deep-dive guides:
 
-1.  **[Language Overview & Syntax](SyntaxAndVariables.md)**: Variables, Primitive constraints, Operators.
-2.  **[Formal Grammar (EBNF)](LanguageGrammar.md)**: The strict technical syntax rules defining valid Vext source files.
-3.  **[Type System Behavior](TypeSystem.md)**: Deep dive into the mechanics of `auto`, data types, implicit casting, and type extraction.
-4.  **[Control Flow & Loops](ControlFlow.md)**: Detailed evaluation semantics for branching and iterative bounds.
-5.  **[Functions & Scoping](Functions.md)**: Encapsulation rules, parameter inference (`numeral`), and shadowing algorithms.
-6.  **[Standard Library Reference](StandardLibrary.md)**: Exhaustive manual for the built-in `IO` and `Math` modules.
-7.  **[Execution Model & Errors](ExecutionModel.md)**: Learn how the stack-based Virtual Machine reads your code and how compiler diagnostic errors are thrown.
+1.  **[Lexical Structure](Language/LexicalStructure.md)**: Discover the fundamental tokens of Vext, comments, literals, and keywords.
+2.  **[Types and Variables](Language/TypesAndVariables.md)**: Master Vext's robust intrinsic typing system (`int`, `float`, `bool`, `string`) and the `auto` keyword.
+3.  **[Expressions and Operators](Language/ExpressionsAndOperators.md)**: Dive deep into the order of operations and the comprehensive operator precedence table.
+4.  **[Formal Grammar (EBNF)](LanguageGrammar.md)**: The strict technical syntax rules defining valid Vext source files.
+5.  **[Control Flow](Language/ControlFlow.md)**: Navigate logic using `if/else`, bounding `while` loops, and fully realized `for` loops.
+6.  **[Functions](Language/Functions.md)**: Build robust components, understand `auto`/`numeral` parameters, default arguments, and shadow recursion.
+7.  **[Standard Library Reference](index.md#6-standard-library-reference)**: Exhaustive manual for the built-in `IO` and `Math` modules.
+8.  **[Execution Model & Errors](ExecutionModel.md)**: Learn how the stack-based Virtual Machine reads your code and how compiler diagnostic errors are thrown.

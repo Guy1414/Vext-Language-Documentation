@@ -19,7 +19,7 @@ You may always override priority limits explicitly using parentheses `( )`.
 | **4** | `==`, `!=` | Equality | `name == "Guy"` |
 | **3** | `&&` | Logical AND | `true && false` |
 | **2** | `\|\|` | Logical OR | `true \|\| false` |
-| **1** | `=`, `+=`, `-=`, `*=`, `/=` | Assignment | `x += 5` |
+| **1** | `=`, `+=`, `-=`, `*=` | Assignment | `x += 5` |
 
 ---
 
