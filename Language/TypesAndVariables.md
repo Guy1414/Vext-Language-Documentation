@@ -20,7 +20,7 @@ Unlike weakly typed languages (like Javascript), you cannot map strings onto int
 
 ## 2. Variable Initialization
 
-You configure variables by denoting the type, the identifier, and an immediate assignment (mandatory).
+You configure variables by denoting the type, the identifier, and an immediate assignment. While assignment is optional, it is highly recommended as unassigned variables default to a null state.
 
 ```vext
 int currentHealth = 100;
@@ -107,4 +107,4 @@ float preciseScore = (float)score; // preciseScore is 95.0
 ```
 
 > [!NOTE]  
-> Casting to `bool` follows the logic where `0` or `0.0` becomes `false`, and any other number becomes `true`. Empty strings become `false`, while non-empty strings become `true`.
+> Casting to `bool` follows the logic where `0` or `0.0` becomes `false`, and any other number becomes `true`. Casting strings to `bool` is not supported.
